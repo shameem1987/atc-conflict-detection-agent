@@ -1,0 +1,32 @@
+
+=== 100 scenarios, unplanned maneuvers: none ===
+Detection (10-minute lookahead):
+  agent, margin 0 NM                     recall 99%  precision 90%  found 214, missed 2, false alerts 24
+  agent, margin 1 NM                     recall 100%  precision 85%  found 216, missed 0, false alerts 37
+  agent, margin 2 NM                     recall 100%  precision 82%  found 216, missed 0, false alerts 49
+  strawman: proximity now, no prediction recall 2%  precision 17%  found 5, missed 211, false alerts 24
+Closed loop (agent proposes, simulated controller approves):
+  scenarios                                      100
+  losses_without_agent                           218
+  losses_with_agent                              7
+  prevented                                      211
+  newly_induced                                  0
+  advisories                                     329
+  advisories_for_pairs_that_never_conflicted     73
+  escalations                                    20
+
+=== 100 scenarios, unplanned maneuvers: 30% of aircraft ===
+Detection (10-minute lookahead):
+  agent, margin 0 NM                     recall 96%  precision 70%  found 167, missed 6, false alerts 71
+  agent, margin 1 NM                     recall 98%  precision 67%  found 170, missed 3, false alerts 83
+  agent, margin 2 NM                     recall 98%  precision 64%  found 170, missed 3, false alerts 95
+  strawman: proximity now, no prediction recall 3%  precision 17%  found 5, missed 168, false alerts 24
+Closed loop (agent proposes, simulated controller approves):
+  scenarios                                      100
+  losses_without_agent                           177
+  losses_with_agent                              7
+  prevented                                      170
+  newly_induced                                  0
+  advisories                                     341
+  advisories_for_pairs_that_never_conflicted     139
+  escalations                                    20
