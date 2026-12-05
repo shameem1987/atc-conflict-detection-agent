@@ -4,6 +4,10 @@
 
 **Predicts loss-of-separation conflicts in closed form, then proposes the least intrusive maneuver, and only if re-simulation proves it is safe against *every* aircraft, including maneuvers already cleared but not yet flown. If no safe fix exists, it escalates to the human instead of guessing.**
 
+<p align="center">
+  <img src="./assets/demo-preview.png" alt="atc-conflict-detection-agent simulation demo output and 100-seed benchmark" width="100%" />
+</p>
+
 ```
 surveillance snapshot (noisy) -> closed-form conflict prediction (10 min lookahead)
    -> candidate maneuvers (heading, flight level, speed), cheapest first
